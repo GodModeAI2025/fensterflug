@@ -642,7 +642,8 @@ function loop(ms) {
     camera.rotateZ(shake * 0.04 * cos(t * 84));
     shake *= exp(-delta * 11);
   }
-  renderer.render(scene, camera);
+  if (game.render) game.render();
+  else renderer.render(scene, camera);
   game.overlay?.(ink, state.width, state.height);
   camera.quaternion.copy(old);
   requestAnimationFrame(loop);
@@ -659,7 +660,8 @@ function run(config) {
   game.setup?.();
   actions(game.actions || []);
   intro();
-  renderer.render(scene, camera);
+  if (game.render) game.render();
+  else renderer.render(scene, camera);
   $("#curtain").hidden = true;
   requestAnimationFrame(loop);
 }
@@ -1548,7 +1550,7 @@ function arrange() {
   origin.position.z = d;
   for (const row of rows) {
     row.root.position.z = relative(row.base);
-    row.root.visible = row.root.position.z < 54 && row.root.position.z > -407;
+    row.root.visible = row.root.position.z < 73 && row.root.position.z > -407;
   }
 }
 function obstacle(increment) {

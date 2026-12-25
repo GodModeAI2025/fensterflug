@@ -60,6 +60,6 @@ npm install --no-save --package-lock=false playwright
 node test.cjs /tmp/fensterflug-bilder
 ```
 
-Bei normalem Browser-Takt ergab die kurze Messung in Chrome auf einem Mac mit M5 Max 59,1 Bilder pro Sekunde bei 1440 × 810 Renderpixeln. 95 Prozent der Zeitabstände lagen bei höchstens 16,8 ms. Die Leistung auf anderen Geräten kann abweichen. Schmale Bildschirme und Touch wurden in Chrome emuliert. Kronen und Stämme verwenden Instanzen. Entfernte Taxis und Dampfteilchen verschwinden aus der Berechnung.
+Bei normalem Browser-Takt ergab die kurze Messung in Chrome auf einem Mac mit M5 Max 59,1 Bilder pro Sekunde bei 1440 × 810 Renderpixeln. 95 Prozent der Zeitabstände lagen bei höchstens 16,7 ms. Die Leistung auf anderen Geräten kann abweichen. Schmale Bildschirme und Touch wurden in Chrome emuliert. Kronen und Stämme verwenden Instanzen. Entfernte Taxis und Dampfteilchen verschwinden aus der Berechnung.
 
 Manhattan ist frei gezeichnet. Nach zehn Blöcken wiederholt sich das Straßenraster. Die Kollisionen berücksichtigen Hauskörper und Boden, die Aufbauten, Bäume und Autos dienen als Kulisse.
