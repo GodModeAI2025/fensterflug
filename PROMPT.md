@@ -75,3 +75,33 @@ Die Steuerung gibt den Tausch von Höhe gegen Fahrt vor. Three.js berechnet Orie
 Die Flugprobe startet vom Tisch, steigt im Dampf von 32 auf 41 Meter, kurvt über die Dächer am Park und endet nach drei Querstraßen. Eine zweite Landung prüft den Rekord nach dem Neustart. Über der ersten Kreuzung hebt der weiße Dampf das Papier bis über die Dächer. Prüfe den Vergleich bei identischer Eingabefolge. Miss die Bildrate mit laufender Uhr. Prüfe Start und Steuerung bei 320 Pixeln Breite, Hoch- und Querformat. Spiele zu zweit bis zur Wertung, trenne den Datenkanal und prüfe Wiederaufnahme und Revanche. Protokolliere, was wirklich auf Geräten und was in Browserprozessen geprüft wurde.
 
 Manhattan ist frei gezeichnet. Nach zehn Blöcken wiederholt sich das Straßenraster. Die Kollisionen berücksichtigen Hauskörper und Boden, die Aufbauten, Bäume und Autos dienen als Kulisse.
+
+## Grafik und Steuerung · 26. Dezember 2026
+
+Führe einen Papierflieger zwischen den Häusern hindurch. Tausche im Sinkflug Höhe gegen Tempo und nutze die Thermik. Erhalte Regeln, Spielstände und vorhandene Spielarten. Nutze die bestehende Darstellung und Eingabesteuerung. Zeige die nächste Aktion vor dem Auslösen und gib nach der Eingabe eine sichtbare Rückmeldung. Bewahre das Solospiel ohne Netz und den zweiten Platz per Einladungslink.
+
+### Bedienung
+
+← → – Kurven · ↑ – Steigen · ↓ – Im Sinkflug Tempo holen · Maus ziehen – Richtung wählen
+
+Links steuern. Nach oben ziehen zum Steigen, nach unten für Tempo.
+
+### Was sich im Spiel gezeigt hat
+
+Steigen kostet Tempo. Die Hilfe erklärt beide Richtungen direkt am Start, damit ein langsamer Gleitflug nicht wie eine defekte Steuerung wirkt.
+
+Der Blick folgt dem Flieger mit einem engeren Bildwinkel. Der Dunst trennt die Häuserreihen, gerichtetes Licht modelliert die Dächer.
+
+### Wiederholbare Prüfung
+
+Am Fenster in den Sinkflug gehen, dann vor dem ersten Hindernis hochziehen. Auf die Höhenanzeige beim Eintritt in die Thermik achten.
+
+Mit eingerichteter Testumgebung laufen `npm test`, `npm run test:browser`, `npm run test:online`. Für die letzte Prüfung brauchen die beiden Browser eine Netzverbindung. Die [Architektur](docs/ARCHITEKTUR.md) nennt die verwendeten Bausteine und die Grenzen der Prüfung.
+
+### Bildvergleich
+
+Bild 7 von 12, Spielschritt 308 im selben Ablauf. [Spielszene als GIF ansehen](bilder/spiel.gif).
+
+| Vorher | Nachher |
+| --- | --- |
+| ![Fensterflug vor der Änderung](bilder/steuerung-vorher.jpg) | ![Fensterflug nach der Änderung](bilder/steuerung-nachher.jpg) |

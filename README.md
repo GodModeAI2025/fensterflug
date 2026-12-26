@@ -2,6 +2,8 @@
 
 [**Spielen**](https://godmodeai2025.github.io/fensterflug/)
 
+[**Spielszene als GIF** · 3,0 s](bilder/spiel.gif) · [Vorher und nachher](PROMPT.md#bildvergleich) · [Steuerung](PROMPT.md#bedienung) · [Architektur](docs/ARCHITEKTUR.md)
+
 Ein Blatt Papier gleitet vom Schreibtisch durchs Fenster. Beschleunige im Sinkflug, steige mit der gewonnenen Geschwindigkeit und lass dich von warmer Straßenluft und Dampfsäulen über Manhattan tragen. Überquerte Querstraßen zählen. Nach der Landung rollt der Flieger bis zum Stillstand aus.
 
 ## Start und Steuerung

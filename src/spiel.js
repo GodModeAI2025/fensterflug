@@ -193,8 +193,8 @@ function city(){
 }
 function setup(){
   stats(['streets','Straßen'],['alt','Höhe'],['dist','Flug']);
-  light=world({top:'#277cce',horizon:'#fcddbe',ambient:'#c4dfff',ground:'#64536a',light:'#ffdea2',sun:[62,42,-162],power:3.95,hemi:2.08,
-    density:.00342,fog:'#a0c6ef',exposure:1.08,shadow:64,map:2048,far:1060});
+  light=world({top:'#277cce',horizon:'#fcddbe',ambient:'#c4dfff',ground:'#64536a',light:'#ffdea2',sun:[62,42,-162],power:4.08,hemi:1.67,
+    density:.00286,fog:'#a8c6e6',exposure:1.02,shadow:64,map:2048,far:1060});
   glider();room();city();
 }
 function reset(){
@@ -332,7 +332,7 @@ function draw(dt,t){
     eye.x=small?.16:.71;eye.y=h+.78;focus.x=small?0:-1.52;
     focus.y=h+(small?-1.57:.03);
   }
-  view(eye,focus,(title?56:53+speed*.49+up*2.1)+(small?13:0),dt,10,.066*bank);
+  view(eye,focus,(title?54:51+speed*.47+up*2.1)+(small?13:0),dt,10,.066*bank);
   light.follow(x,12,-28);
   setText('#streets',streets);setText('#alt',round(h)+' m');setText('#dist',floor(d)+' m');
 }
@@ -348,6 +348,6 @@ const duo=race({
 run({duo,id:'fensterflug',title:'Fenster\nflug',over:'Manhattan    /    07.26 Uhr',start:'Losfliegen',
   text:'Ein Blatt Papier, ein offenes Fenster. Wie viele Straßen schaffst du im Aufwind der Stadt?',
   aside:'Im Sinkflug holst du Schwung. Über hellem Asphalt und weißem Dampf gewinnst du Höhe.',
-  keys:'← →   Kurven     ↑   Steigen     ↓   Tempo holen     oder mit der Maus ziehen',
-  phone:'Ziehe den Kreis. Hoch zum Steigen, runter für Tempo.',
+  controls:[['← →','Kurven'],['↑','Steigen'],['↓','Im Sinkflug Tempo holen'],['Maus ziehen','Richtung wählen']],
+  phone:'Links steuern. Nach oben ziehen zum Steigen, nach unten für Tempo.',
   victory:'Gelandet',mouseAxis:true,setup,reset,tick,draw});
