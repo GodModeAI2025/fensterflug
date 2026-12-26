@@ -94,6 +94,10 @@ Der Blick folgt dem Flieger mit einem engeren Bildwinkel. Der Dunst trennt die H
 
 ### Wiederholbare Prüfung
 
+Prüfe das Querformat auch mit eingeblendeter Safari-Leiste. Bei 852 × 283 Pixeln bleiben links und rechts je 59 Pixel und unten 20 Pixel für den Geräterand frei. Kontrolliere die Bildschirme in beiden Drehrichtungen.
+
+Drehe das Gerät nach dem Start. Prüfe, dass der Spielhinweis und im Duell die Anzeige für den zweiten Platz die Steuerung frei lassen.
+
 Am Fenster in den Sinkflug gehen, dann vor dem ersten Hindernis hochziehen. Auf die Höhenanzeige beim Eintritt in die Thermik achten.
 
 Mit eingerichteter Testumgebung laufen `npm test`, `npm run test:browser`, `npm run test:online`. Für die letzte Prüfung brauchen die beiden Browser eine Netzverbindung. Die [Architektur](docs/ARCHITEKTUR.md) nennt die verwendeten Bausteine und die Grenzen der Prüfung.
